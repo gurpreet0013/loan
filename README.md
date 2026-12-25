@@ -1,2 +1,2 @@
 # loan
-Demo-loanApplication
+Loan application demo built with Angular and TypeScript
